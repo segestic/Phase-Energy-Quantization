@@ -4,7 +4,7 @@ Prompt-processing vs. generation energy of a 4-bit and 8-bit medical language mo
 
 Code and data for the letter
 
-> O. O. Odewole and S. Başaran, "When Does 4-Bit Quantization Save Energy? Prompt Processing Versus Generation of a Medical Language Model on a Two-Core Laptop CPU," submitted to *IEEE Embedded Systems Letters*.
+> O. O. Odewole and S. Başaran, "When Does 4-Bit Quantization Save Energy? Prompt Processing Versus Generation of a Medical Language Model on a Two-Core Laptop CPU," submitted to ************.
 
 The study measures CPU-package energy (Intel RAPL) of MediLITE-QA, a fine-tuned Phi-3.5-mini-instruct model (3.8B parameters), in its published 4-bit (Q4_K_M) and 8-bit (Q8_0) GGUF files at 1, 2 and 4 threads on an Intel Core i3-4005U laptop. Energy is measured separately for option scoring (multiple-choice answering, dominated by prompt processing) and for generation. The model is described in O. O. Odewole and S. Başaran, *Sustainability* 18(21), 11245, 2026, https://doi.org/10.3390/su182111245.
 
